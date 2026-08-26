@@ -1,0 +1,50 @@
+body {
+    background-color: #f2f2f2;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 40px;
+}
+
+h1 {
+    color: #1565c0;
+    margin-bottom: 30px;
+}
+
+#cep {
+    width: 250px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+#btn_buscar {
+    padding: 12px 20px;
+    margin-left: 8px;
+    background-color: #1565c0;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#btn_buscar:hover {
+    background-color: #0d47a1;
+}
+
+#logradouro,
+#bairro,
+#cidade,
+#estado {
+    background-color: white;
+    width: 400px;
+    margin: 15px auto;
+    padding: 12px;
+    border-radius: 6px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    color: #333;
+    font-size: 17px;
+    text-align: left;
+}
