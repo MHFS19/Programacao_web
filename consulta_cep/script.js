@@ -36,4 +36,10 @@ botao_buscar.addEventListener('click', async function(){
 }
 )
 
+campo_cep.addEventListener("keydown", function(event) {
 
+    if (event.key === "Enter") {
+        botao_buscar.click();
+    }
+
+});
