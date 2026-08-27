@@ -1,0 +1,64 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 40px;
+    color: #333;
+}
+
+#data {
+    display: block;
+    width: 220px;
+    padding: 10px;
+    margin: 20px auto 10px auto;
+
+    border: 1px solid #ccc;
+    border-radius: 5px;
+
+    font-size: 16px;
+}
+
+#btn_buscar {
+    display: block;
+    margin: 0 auto 30px auto;
+
+    padding: 10px 25px;
+
+    background-color: #2d6cdf;
+    color: white;
+
+    border: none;
+    border-radius: 5px;
+
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#btn_buscar:hover {
+    background-color: #1f4fa8;
+}
+
+#resultado {
+    width: 500px;
+    max-width: 90%;
+
+    margin: 0 auto 40px auto;
+}
+
+#resultado p {
+    background-color: white;
+
+    padding: 15px;
+    margin-bottom: 12px;
+
+    border-radius: 6px;
+
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+
+    line-height: 1.6;
+}
